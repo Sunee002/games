@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Truth or Dare Multiplayer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h2>Truth or Dare Multiplayer</h2>
+<input type="text" id="playerName" placeholder="Enter your name">
+<button id="joinBtn">Join Game</button>
+
+<div id="gameArea" style="display:none;">
+<h3>Players:</h3>
+<ul id="playerList"></ul>
+
+<h3>Current Turn: <span id="currentTurn"></span></h3>
+
+<div id="questionArea"></div>
+
+<button id="truthBtn">Truth</button>
+<button id="dareBtn">Dare</button>
+
+<textarea id="answer" placeholder="Type your answer..." style="display:none;"></textarea>
+<button id="submitAnswer" style="display:none;">Submit Answer</button>
+</div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>

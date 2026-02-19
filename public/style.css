@@ -1,0 +1,155 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe); /* Bluish gradient */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f0f8ff; /* Light bluish text for contrast */
+}
+
+/* Container */
+.container {
+    width: 95%;
+    max-width: 480px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* Header */
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: #e0f7ff;
+}
+
+/* Input and Button Styles */
+input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 15px;
+    font-size: 16px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: #f0f8ff;
+}
+
+textarea {
+    resize: none;
+    min-height: 80px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    /* New vibrant gradient */
+    background: linear-gradient(135deg, #6a11cb, #2575fc); /* Purple → Blue */
+    color: #fff;
+
+    /* Subtle inner glow */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2), inset 0 0 8px rgba(255,255,255,0.1);
+}
+
+button:hover:not(:disabled) {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3), inset 0 0 10px rgba(255,255,255,0.2);
+}
+
+button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+/* Player List */
+#playerList {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+#playerList li {
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    background: rgba(255,255,255,0.2);
+    text-align: center;
+    color: #f0f8ff;
+    transition: all 0.3s;
+}
+
+#playerList li.current {
+    background: #00ffff; /* Cyan highlight for current player */
+    color: #000;
+    font-weight: bold;
+}
+
+/* Question Area */
+#questionArea {
+    margin-bottom: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.question-box {
+    background: rgba(255,255,255,0.2);
+    border-left: 5px solid #00f2fe;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    transition: all 0.3s;
+    color: #f0f8ff;
+}
+
+.question-box strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.question-box em {
+    font-size: 14px;
+    color: #d0f0ff;
+}
+
+/* Answer Area */
+#answer {
+    margin-bottom: 10px;
+}
+
+/* Mobile Scroll */
+@media screen and (max-width: 500px) {
+    .container {
+        padding: 15px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    input, textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
